@@ -1,40 +1,40 @@
 :root {
-  --bg: #111118;
-  --text: #dcdce4;
-  --muted: #6e6e80;
+  --bg: #0b0b10;
+  --text: #a9a9b8;
+  --muted: #4a4a5a;
   --accent: #ffd23f;
 }
 
 body {
-  max-width: 38rem;
-  margin: 4rem auto;
+  max-width: 32rem;
+  margin: 18vh auto 4rem;
   padding: 0 1.25rem;
-  font: 15px/1.75 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font: 15px/1.9 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   color: var(--text);
   background: var(--bg);
+  animation: fade-in 2.5s ease-out;
 }
+@keyframes fade-in { from { opacity: 0; } }
 
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
+a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+a:hover { color: var(--accent); border-color: var(--accent); }
 
 /* game menu: the selected item gets a ▶ cursor */
-nav { margin-bottom: 3rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.08em; }
-nav a { color: var(--muted); margin-right: 1.5rem; }
-nav a:hover, nav a[aria-current] { color: var(--text); text-decoration: none; }
+nav { margin-bottom: 4rem; font-size: 0.85rem; }
+nav a { color: var(--muted); margin-right: 1.5rem; border: 0; }
+nav a:hover, nav a[aria-current] { color: var(--text); }
 nav a[aria-current]::before { content: "\25B6 "; color: var(--accent); }
 
-h1 { font-size: 1.5rem; text-transform: uppercase; letter-spacing: 0.08em; }
+h1 { font-size: 1.3rem; font-weight: normal; color: #e0e0ea; letter-spacing: 0.1em; }
 h1::after { content: "_"; color: var(--accent); animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
-h2 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-top: 2.5rem; }
-
 ul { list-style: none; padding-left: 0; }
-li { padding-left: 1.5rem; text-indent: -1.5rem; margin-bottom: 0.7rem; }
-li::before { content: "\25B8  "; color: var(--accent); }
+li { padding-left: 1.5rem; text-indent: -1.5rem; margin-bottom: 0.4rem; }
+li::before { content: "\25B8  "; color: var(--muted); }
 
-footer { margin-top: 4rem; color: var(--muted); font-size: 0.8rem; }
+footer { margin-top: 6rem; }
 
 @media (prefers-reduced-motion: reduce) {
-  h1::after { animation: none; }
+  body, h1::after { animation: none; }
 }
