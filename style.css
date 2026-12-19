@@ -1,20 +1,18 @@
 :root {
   --bg: #0b0b10;
-  --text: #a9a9b8;
-  --muted: #4a4a5a;
+  --text: #c8c8d4;
+  --muted: #6e6e80;
   --accent: #ffd23f;
 }
 
 body {
-  max-width: 32rem;
-  margin: 18vh auto 4rem;
+  max-width: 38rem;
+  margin: 4rem auto;
   padding: 0 1.25rem;
-  font: 15px/1.9 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font: 15px/1.75 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   color: var(--text);
   background: var(--bg);
-  animation: fade-in 2.5s ease-out;
 }
-@keyframes fade-in { from { opacity: 0; } }
 
 a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
 a:hover { color: var(--accent); border-color: var(--accent); }
@@ -25,16 +23,18 @@ nav a { color: var(--muted); margin-right: 1.5rem; border: 0; }
 nav a:hover, nav a[aria-current] { color: var(--text); }
 nav a[aria-current]::before { content: "\25B6 "; color: var(--accent); }
 
-h1 { font-size: 1.3rem; font-weight: normal; color: #e0e0ea; letter-spacing: 0.1em; }
+h1 { font-size: 1.5rem; color: #e0e0ea; }
 h1::after { content: "_"; color: var(--accent); animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
 ul { list-style: none; padding-left: 0; }
 li { padding-left: 1.5rem; text-indent: -1.5rem; margin-bottom: 0.4rem; }
-li::before { content: "\25B8  "; color: var(--muted); }
+li::before { content: "\25B8  "; color: var(--accent); }
+h2 { font-size: 0.95rem; color: var(--muted); margin-top: 2.5rem; }
+b { color: #e0e0ea; }
 
-footer { margin-top: 6rem; }
+footer { margin-top: 4rem; color: var(--muted); font-size: 0.8rem; }
 
 @media (prefers-reduced-motion: reduce) {
-  body, h1::after { animation: none; }
+  h1::after { animation: none; }
 }
