@@ -24,8 +24,6 @@ nav a:hover, nav a[aria-current] { color: var(--text); }
 nav a[aria-current]::before { content: "\25B6 "; color: var(--accent); }
 
 h1 { font-size: 1.5rem; color: #e0e0ea; }
-h1::after { content: "_"; color: var(--accent); animation: blink 1s steps(1) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
 
 ul { list-style: none; padding-left: 0; }
 li { padding-left: 1.5rem; text-indent: -1.5rem; margin-bottom: 0.4rem; }
@@ -34,7 +32,3 @@ h2 { font-size: 0.95rem; color: var(--muted); margin-top: 2.5rem; }
 b { color: #e0e0ea; }
 
 footer { margin-top: 4rem; color: var(--muted); font-size: 0.8rem; }
-
-@media (prefers-reduced-motion: reduce) {
-  h1::after { animation: none; }
-}
