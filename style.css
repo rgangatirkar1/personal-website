@@ -32,6 +32,8 @@ h2 { font-size: 0.95rem; color: var(--muted); margin-top: 2.5rem; }
 b { color: #e0e0ea; }
 h3 { font-size: 1rem; color: #e0e0ea; margin: 1.5rem 0 0; }
 .prof { margin: 0; color: var(--muted); font-size: 0.85rem; }
-.course p:empty { display: none; }
+p:empty { display: none; }
+.byline { margin-top: -0.5rem; color: var(--muted); }
+.stars { color: var(--accent); font-size: 1.2rem; letter-spacing: 0.15em; }
 
 footer { margin-top: 4rem; color: var(--muted); font-size: 0.8rem; }
