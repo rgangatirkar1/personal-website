@@ -40,7 +40,7 @@ p:empty { display: none; }
 .course p:not([class]) { margin: 1.25rem 0; font-size: 1rem; line-height: 1.8; color: #dcdce6; }
 .stars { color: var(--accent); font-size: 1.2rem; letter-spacing: 0.15em; }
 /* half star: a filled star cut at 50%, laid over the outline */
-.half { position: relative; display: inline-block; letter-spacing: 0; }
+.half { position: relative; display: inline-block; letter-spacing: 0; margin-right: 0.15em; }
 .half::before { content: "\2605"; position: absolute; left: 0; width: 50%; overflow: hidden; }
 
 footer { margin-top: 4rem; color: var(--muted); font-size: 0.8rem; }
