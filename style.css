@@ -37,8 +37,7 @@ p:empty { display: none; }
 .course .stars { margin: 0; }
 .course { margin-bottom: 2.5rem; }
 .course h3 { font-size: 1.15rem; }
-/* review text: proportional font, easier than monospace for long reading */
-.course p:not([class]) { margin: 1.1rem 0; font: 1.0625rem/1.7 system-ui, sans-serif; color: #dcdce6; }
+.course p:not([class]) { margin: 1.25rem 0; font-size: 1rem; line-height: 1.8; color: #dcdce6; }
 .stars { color: var(--accent); font-size: 1.2rem; letter-spacing: 0.15em; }
 /* half star: a filled star cut at 50%, laid over the outline */
 .half { position: relative; display: inline-block; letter-spacing: 0; }
